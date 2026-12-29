@@ -10,6 +10,8 @@ A responsive, heritage-inspired jewellery storefront built with HTML, CSS and va
 - Shopping bag, quantity controls and wishlist persisted in browser local storage.
 - WhatsApp enquiry checkout, activated after configuring business contact details.
 - Responsive desktop and mobile navigation.
+- Individual product detail pages at `product.html?id=PRODUCT_ID`.
+- Regional collection pages at `collections.html?region=REGION`, with editorial descriptions and linked products.
 
 ## Run locally
 Open `index.html` in a browser, or serve the repository folder using any static web server.
